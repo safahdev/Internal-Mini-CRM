@@ -1,0 +1,4 @@
+# Block all direct HTTP access to the root.
+# Only /public should be the web root.
+Options -Indexes
+Deny from all
